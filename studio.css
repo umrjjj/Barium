@@ -1,0 +1,46 @@
+html,body{min-height:100%}
+.bar{display:flex;align-items:center;gap:10px;padding:14px 26px;border-bottom:1px solid var(--line);backdrop-filter:blur(10px);position:sticky;top:0;z-index:5;background:rgba(8,9,13,.7)}
+.bar .logo{width:30px;height:30px;object-fit:contain;filter:drop-shadow(0 3px 10px rgba(140,145,255,.5))}
+.bar .wordmark{font-size:15px}
+.pill{margin-left:auto;display:flex;align-items:center;gap:8px;padding:5px 12px;border-radius:99px;border:1px solid var(--line2);background:var(--panel);font-size:12px;color:var(--mute)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);animation:pulse 1.4s infinite}
+.pill.done i{background:var(--ok);box-shadow:0 0 10px var(--ok);animation:none}
+.pill.err i{background:var(--err);box-shadow:0 0 10px var(--err);animation:none}
+@keyframes pulse{50%{opacity:.35}}
+main{max-width:1100px;margin:0 auto;padding:26px}
+.hero{display:flex;gap:20px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+h1{font-size:25px;font-weight:700;letter-spacing:-.01em;background:linear-gradient(180deg,#fff,#b9bcf2);-webkit-background-clip:text;background-clip:text;color:transparent;word-break:break-all}
+.sub{color:var(--mute);margin-top:4px;font-size:13.5px}
+.actions{display:flex;gap:10px;flex:none}
+.actions .btn-primary{padding:11px 18px}
+.progress{height:6px;border-radius:99px;background:rgba(255,255,255,.06);overflow:hidden}
+.bar-fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#8589f3,#e6e7ff);box-shadow:0 0 18px rgba(140,145,255,.8);transition:width .4s ease}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0 20px}
+.stats div{padding:12px 14px;border-radius:var(--r);background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column}
+.stats b{font-size:20px;font-weight:650;font-variant-numeric:tabular-nums}
+.stats span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.banner{padding:12px 14px;border-radius:12px;margin-bottom:16px;font-size:13px;border:1px solid rgba(255,143,143,.35);background:rgba(255,143,143,.08);color:#ffc2c2;white-space:pre-wrap}
+.banner.info{border-color:rgba(255,207,112,.3);background:rgba(255,207,112,.07);color:#ffdf9c}
+.banner[hidden]{display:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.empty{padding:50px 0;text-align:center;color:var(--dim)}
+.grid:not(:empty) + .empty{display:none}
+.card{border-radius:16px;background:var(--panel);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;animation:rise .4s ease both;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(169,173,255,.4);transform:translateY(-2px)}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.thumb{height:210px;background:#0b0c12;overflow:hidden;position:relative;cursor:zoom-in;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;display:block;object-fit:cover;object-position:top}
+.thumb::after{content:"";position:absolute;inset:auto 0 0 0;height:60px;background:linear-gradient(transparent,rgba(8,9,13,.85))}
+.cb{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px}
+.ct{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cu{font-size:11px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{font-family:var(--mono);font-size:10.5px;padding:3px 8px;border-radius:99px;background:rgba(169,173,255,.1);border:1px solid rgba(169,173,255,.25);color:var(--acc2)}
+.tag.warn{background:rgba(255,207,112,.08);border-color:rgba(255,207,112,.3);color:#ffdf9c}
+.cbtn{display:flex;gap:8px;margin-top:2px}
+.cbtn button{flex:1;padding:7px 10px;font-size:12px}
+.log{margin-top:26px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.log summary{padding:10px 14px;cursor:pointer;color:var(--mute);font-size:12px}
+.log pre{padding:0 14px 14px;font-size:11px;color:var(--mute);max-height:240px;overflow:auto;white-space:pre-wrap}
+.tip{margin-top:14px;font-size:12px;color:var(--dim);text-align:center}
+@media (max-width:760px){.hero{flex-direction:column;align-items:stretch}.stats{grid-template-columns:repeat(2,1fr)}}
