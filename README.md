@@ -22,7 +22,7 @@
 Barium takes full-page screenshots, top to bottom, of a single page or an entire website, at one or more viewport widths. The images are named and organised so you can drag them straight onto a Figma canvas.
 
 <div align="center">
-  <img src="assets/demo.gif" alt="Barium demo" width="720" />
+  <img src="assets/barium-demo.gif" alt="Barium demo" width="720" />
 </div>
 
 ## Features
