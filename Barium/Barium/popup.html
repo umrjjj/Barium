@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Barium</title>
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<div class="shell">
+  <header class="top">
+    <img class="logo" src="icons/logo.png" alt="">
+    <div class="brand">
+      <div class="wordmark name">Barium</div>
+      <div class="tag">Full-site screenshots, Figma-ready</div>
+    </div>
+    <span class="ver">v1.0</span>
+  </header>
+
+  <section class="page" id="pageCard">
+    <img id="fav" class="fav" alt="">
+    <div class="pg">
+      <div class="pt" id="pTitle">Loading…</div>
+      <div class="pu mono" id="pUrl"></div>
+    </div>
+  </section>
+
+  <div class="seg seg-big" data-group="mode">
+    <button data-value="page" class="on">This page</button>
+    <button data-value="site">Whole site</button>
+  </div>
+
+  <div class="label">Viewport widths <span class="hint">pick one or more</span></div>
+  <div class="chips" id="vpChips">
+    <button class="chip" data-vp="1440"><b>Desktop</b><span>1440</span></button>
+    <button class="chip" data-vp="1280"><b>Laptop</b><span>1280</span></button>
+    <button class="chip" data-vp="768"><b>Tablet</b><span>768</span></button>
+    <button class="chip" data-vp="390"><b>Mobile</b><span>390</span></button>
+  </div>
+  <label class="custom"><span>Custom width</span><input id="customVp" type="number" min="320" max="3840" placeholder="1920"><em>px</em></label>
+
+  <div class="row2">
+    <div>
+      <div class="label">Resolution</div>
+      <div class="seg" data-group="scale">
+        <button data-value="1" class="on">1×</button>
+        <button data-value="2">2×</button>
+      </div>
+    </div>
+    <div>
+      <div class="label">Format</div>
+      <div class="seg" data-group="fmt">
+        <button data-value="png" class="on">PNG</button>
+        <button data-value="jpeg">JPG</button>
+        <button data-value="webp">WebP</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toggles">
+    <label class="tg"><input type="checkbox" id="slice"><i></i><span><b>Figma-ready slices</b><small>Cut tall pages into ≤ 4096 px images</small></span></label>
+    <label class="tg"><input type="checkbox" id="autoscroll"><i></i><span><b>Load lazy content</b><small>Scroll through the page before capturing</small></span></label>
+    <label class="tg"><input type="checkbox" id="hideFloating"><i></i><span><b>Hide floating elements</b><small>Cookie bars, chat bubbles, sticky headers</small></span></label>
+  </div>
+
+  <div class="site" id="siteOpts">
+    <div class="row2">
+      <div>
+        <div class="label">Max pages</div>
+        <input class="num" id="maxPages" type="number" min="1" max="200" value="20">
+      </div>
+      <div>
+        <div class="label">Link depth</div>
+        <div class="seg" data-group="depth">
+          <button data-value="1">1</button>
+          <button data-value="2" class="on">2</button>
+          <button data-value="3">3</button>
+        </div>
+      </div>
+    </div>
+    <label class="tg"><input type="checkbox" id="useSitemap"><i></i><span><b>Also read sitemap.xml</b><small>Finds pages that aren't linked from the menu</small></span></label>
+  </div>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <button class="btn-primary" id="go"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg><span id="goText">Capture page</span></button>
+  <div class="foot" id="summary"></div>
+  <div class="foot dim">Runs fully on your device. Nothing is uploaded.</div>
+</div>
+<script src="popup.js"></script>
+</body>
+</html>

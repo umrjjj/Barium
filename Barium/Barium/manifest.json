@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Barium - Full-site Screenshots for Figma",
+  "short_name": "Barium",
+  "version": "1.0.0",
+  "description": "Capture full pages or an entire website top to bottom, at multiple viewport widths, as Figma-ready images.",
+  "minimum_chrome_version": "110",
+  "action": {
+    "default_title": "Barium",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["debugger", "tabs", "scripting", "storage"],
+  "host_permissions": ["<all_urls>"]
+}
